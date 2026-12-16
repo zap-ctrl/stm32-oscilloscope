@@ -1,0 +1,110 @@
+** Drc report for STM32 Oscilloscope.kicad_pcb **
+** Created on 2026-12-16T19:38:11 **
+** Report includes: Errors **
+
+** Found 17 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(173.2200 mm, 71.1500 mm): Pad A1 [GND] of J1 on F.Cu
+    @(174.2950 mm, 70.8400 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(173.2200 mm, 71.1500 mm): Pad B12 [GND] of J1 on F.Cu
+    @(174.2950 mm, 70.8400 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(173.2200 mm, 64.7500 mm): Pad A12 [GND] of J1 on F.Cu
+    @(174.2950 mm, 65.0600 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2540 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(173.2200 mm, 64.7500 mm): Pad B1 [GND] of J1 on F.Cu
+    @(174.2950 mm, 65.0600 mm): NPTH pad of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(150.6500 mm, 69.9250 mm): Pad 1 [GND] of C17 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(173.2200 mm, 71.1500 mm): Pad A1 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(173.2200 mm, 64.7500 mm): Pad A12 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(173.2200 mm, 64.7500 mm): Pad B1 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(173.2200 mm, 71.1500 mm): Pad B12 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(167.7875 mm, 66.8500 mm): Pad 2 [GND] of U3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(172.4545 mm, 67.5129 mm): Track [/USBCD+] on F.Cu, length 0.6416 mm
+    @(173.2200 mm, 67.7000 mm): Pad A7 [/USBCD-] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(153.7875 mm, 64.5250 mm): Track [+3V3] on F.Cu, length 0.9546 mm
+    @(154.2875 mm, 64.9625 mm): Pad 47 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(172.7674 mm, 67.2000 mm): Track [/USBCD+] on F.Cu, length 0.4426 mm
+    @(173.2200 mm, 67.7000 mm): Pad A7 [/USBCD-] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(174.2950 mm, 70.8400 mm): NPTH pad of J1
+    @(173.2200 mm, 71.1500 mm): Pad A1 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(174.2950 mm, 70.8400 mm): NPTH pad of J1
+    @(173.2200 mm, 71.1500 mm): Pad B12 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(174.2950 mm, 65.0600 mm): NPTH pad of J1
+    @(173.2200 mm, 64.7500 mm): Pad A12 [GND] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(174.2950 mm, 65.0600 mm): NPTH pad of J1
+    @(173.2200 mm, 64.7500 mm): Pad B1 [GND] of J1 on F.Cu
+
+** Found 6 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.6500 mm, 69.9250 mm): Pad 1 [GND] of C17 on F.Cu
+    @(153.1000 mm, 69.1500 mm): Pad 8 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(153.1000 mm, 69.1500 mm): Pad 8 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+    @(154.2875 mm, 64.9625 mm): Pad 47 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.7875 mm, 71.8375 mm): Pad 23 [GND] of U1 on F.Cu
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.9750 mm, 66.1500 mm): Pad 35 [GND] of U1 on F.Cu
+    @(104.4000 mm, 100.6000 mm): Zone 'Layer 2 GND' [GND] on F.Cu and B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.0375 mm, 70.9000 mm): Pad 3 [Net-(U4-EN)] of U4 on F.Cu
+    @(169.4000 mm, 71.1250 mm): Pad 1 [Net-(U4-EN)] of R11 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

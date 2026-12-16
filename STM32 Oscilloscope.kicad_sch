@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "STM32 Oscilloscope")
-		(date "2026-12-14")
-		(rev "0.6")
+		(date "2026-12-16")
+		(rev "0.7")
 		(company "Abhigyan Madhukalya")
 	)
 	(lib_symbols
@@ -1124,7 +1124,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x04"
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1144,8 +1144,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04"
-				(at 0 -7.62 0)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1176,7 +1176,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1209,10 +1209,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_1_1"
+			(symbol "Conn_01x03_1_1"
 				(rectangle
 					(start -1.27 3.81)
-					(end 1.27 -6.35)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1246,17 +1246,6 @@
 				(rectangle
 					(start -1.27 -2.413)
 					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -1312,24 +1301,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3287,13 +3258,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
-				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom no)
@@ -3301,7 +3268,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
-				(at 0 6.35 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3310,8 +3277,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole_Pad"
-				(at 0 4.445 0)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3342,7 +3309,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole with connection"
+			(property "Description" "Mounting Hole without connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3364,7 +3331,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*Pad*"
+			(property "ki_fp_filters" "MountingHole*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3375,9 +3342,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_Pad_0_1"
+			(symbol "MountingHole_0_1"
 				(circle
-					(center 0 1.27)
+					(center 0 0)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -3385,26 +3352,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
 					)
 				)
 			)
@@ -4255,6 +4202,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
@@ -5015,7 +5126,7 @@
 		(uuid "789a816f-bfd4-4d7a-966b-794284e8da24")
 	)
 	(rectangle
-		(start 179.07 124.46)
+		(start 179.07 125.73)
 		(end 217.17 140.97)
 		(stroke
 			(width 0)
@@ -5028,7 +5139,7 @@
 	)
 	(rectangle
 		(start 15.24 91.44)
-		(end 73.66 127)
+		(end 46.99 127)
 		(stroke
 			(width 0)
 			(type dash)
@@ -5088,7 +5199,7 @@
 	)
 	(text "Mounting Holes"
 		(exclude_from_sim no)
-		(at 43.434 96.012 0)
+		(at 30.48 95.758 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -5122,7 +5233,7 @@
 	)
 	(text "STLink Pins"
 		(exclude_from_sim no)
-		(at 209.296 126.492 0)
+		(at 210.312 128.016 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5163,12 +5274,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2123c0e8-bd33-4829-891e-36e630698466")
-	)
-	(junction
-		(at 222.25 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2729027d-991c-4985-8fbd-a54541d63a2c")
 	)
 	(junction
 		(at 54.61 146.05)
@@ -5361,6 +5466,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f13a83ef-f051-4341-b98f-c6161c611d5f")
+	)
+	(junction
+		(at 217.17 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f572825c-e3a5-4253-8fd5-46a56d03650d")
 	)
 	(no_connect
 		(at 231.14 101.6)
@@ -5714,6 +5825,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 53.34) (xy 231.14 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2961180e-e6cf-4c4b-b008-3c4aab53aa6e")
+	)
+	(wire
+		(pts
 			(xy 113.03 173.99) (xy 116.84 173.99)
 		)
 		(stroke
@@ -5791,16 +5912,6 @@
 			(type default)
 		)
 		(uuid "326ce6af-5987-4242-af4e-d5aaaf3854cf")
-	)
-	(wire
-		(pts
-			(xy 210.82 53.34) (xy 208.28 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "327a9f16-203e-403d-b68f-ff21ae3b23f9")
 	)
 	(wire
 		(pts
@@ -5891,6 +6002,26 @@
 			(type default)
 		)
 		(uuid "39c4fcf9-f4a5-403f-86d5-47d6c3caf429")
+	)
+	(wire
+		(pts
+			(xy 204.47 40.64) (xy 204.47 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b7a8510-7534-46d0-bb95-7546d59891a1")
+	)
+	(wire
+		(pts
+			(xy 217.17 50.8) (xy 217.17 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c76b13c-7813-4e28-9e4a-87121cc102e1")
 	)
 	(wire
 		(pts
@@ -6051,16 +6182,6 @@
 			(type default)
 		)
 		(uuid "512cb666-fc73-4670-84f5-a0c830745096")
-	)
-	(wire
-		(pts
-			(xy 215.9 53.34) (xy 222.25 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "532426dd-b3e4-4f2a-9fba-f9463657c5c8")
 	)
 	(wire
 		(pts
@@ -6314,16 +6435,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 44.45) (xy 222.25 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "809ddbc8-3a7b-45fc-90af-01b449aaf23a")
-	)
-	(wire
-		(pts
 			(xy 132.08 173.99) (xy 134.62 173.99)
 		)
 		(stroke
@@ -6474,6 +6585,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 53.34) (xy 204.47 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32647d3-f7a9-4a76-a70a-14602348e771")
+	)
+	(wire
+		(pts
 			(xy 54.61 140.97) (xy 62.23 140.97)
 		)
 		(stroke
@@ -6571,16 +6692,6 @@
 			(type default)
 		)
 		(uuid "bccad0fe-4a4b-46a3-a078-3b7c9f6ad274")
-	)
-	(wire
-		(pts
-			(xy 208.28 53.34) (xy 208.28 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdad700b-ea25-4109-8697-39c4fa35e8f9")
 	)
 	(wire
 		(pts
@@ -6774,6 +6885,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 40.64) (xy 217.17 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5dff780-d5d6-4c75-8e3b-aeb0ad32e993")
+	)
+	(wire
+		(pts
 			(xy 229.87 24.13) (xy 220.98 24.13)
 		)
 		(stroke
@@ -6821,6 +6942,16 @@
 			(type default)
 		)
 		(uuid "d86920d8-560c-4e6b-8feb-7399777df0fa")
+	)
+	(wire
+		(pts
+			(xy 204.47 53.34) (xy 217.17 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d898ef5e-cf7f-4fff-97d4-9c061ae8316b")
 	)
 	(wire
 		(pts
@@ -6944,26 +7075,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 128.27) (xy 195.58 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef443e80-b0fe-448c-b557-c27f95d5d19c")
-	)
-	(wire
-		(pts
-			(xy 222.25 53.34) (xy 231.14 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efbd0fa4-3e4b-4c95-bfc1-593f4d72c0cf")
-	)
-	(wire
-		(pts
 			(xy 135.89 81.28) (xy 139.7 81.28)
 		)
 		(stroke
@@ -7052,16 +7163,6 @@
 		)
 		(uuid "07a2d9c1-aba8-4a28-a430-9cfbbc04118e")
 	)
-	(label "STLINK_RST"
-		(at 222.25 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30cf9549-70a2-4d8d-a8e1-48f39ee90e56")
-	)
 	(label "OUT_SIG"
 		(at 148.59 39.37 0)
 		(effects
@@ -7101,16 +7202,6 @@
 			(justify right bottom)
 		)
 		(uuid "4407169f-b772-4776-887d-0b4433c58a3b")
-	)
-	(label "STLINK_RST"
-		(at 194.31 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6090ae20-3ffa-4479-96f6-430e3586dd6f")
 	)
 	(label "STLINK_SWDIO"
 		(at 266.7 86.36 0)
@@ -7243,6 +7334,85 @@
 		(uuid "fba45f8d-5987-4bd0-bade-3217cf9c0c95")
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 217.17 40.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02e223e9-c1dd-4962-b31d-d70979effc32")
+		(property "Reference" "#PWR030"
+			(at 217.17 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 217.17 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 217.17 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f10e00c7-2d74-4feb-9c9c-73b4c1ebdbd3")
+		)
+		(instances
+			(project "STM32 Oscilloscope"
+				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 226.06 127 0)
 		(unit 1)
@@ -7276,7 +7446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
@@ -7398,85 +7568,6 @@
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 20.32 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09e6dea8-1ecc-4816-8219-012dd6efe6f0")
-		(property "Reference" "#PWR032"
-			(at 20.32 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 20.32 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 20.32 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d57edf5-a6f5-41e6-8661-3aa7b1a12d9b")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -7637,6 +7728,82 @@
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 22.86 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2092c09f-45d0-4be8-a3cc-eaaeb2e49921")
+		(property "Reference" "H1"
+			(at 25.4 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 25.4 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 22.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 22.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STM32 Oscilloscope"
+				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -7914,7 +8081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 134.62 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -8045,6 +8212,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 200.66 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b2b4e16-5f54-4068-a1c6-38c767d9824b")
+		(property "Reference" "J2"
+			(at 203.2 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 203.2 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x03_P2.00mm_Vertical"
+			(at 200.66 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 200.66 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6bb56bef-1942-4ad4-b4b4-7c17e243e40f")
+		)
+		(pin "3"
+			(uuid "3e71c21f-b470-41fe-81f3-63ea46067c6b")
+		)
+		(pin "1"
+			(uuid "7f25c784-031c-4a65-be1d-1115077597c4")
+		)
+		(instances
+			(project "STM32 Oscilloscope"
+				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
 		(at 124.46 176.53 0)
 		(unit 1)
@@ -8167,7 +8419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 113.03 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -8550,85 +8802,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 50.8 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "407bf604-d6ec-4378-a6b6-e6bfc04ff6b6")
-		(property "Reference" "H4"
-			(at 53.34 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 53.34 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
-			(at 50.8 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 50.8 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "54a8d18d-7f04-46c6-ac2b-7b704daff868")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 104.14 82.55 0)
 		(unit 1)
@@ -8899,7 +9072,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 87.122 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -8948,8 +9121,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 20.32 105.41 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 22.86 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8958,9 +9131,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "435c01ee-e630-44a0-8b02-78bfb1a3c407")
-		(property "Reference" "H1"
-			(at 22.86 102.8699 0)
+		(uuid "42973843-6b13-4d5d-a35c-debfb6d5c7ce")
+		(property "Reference" "H4"
+			(at 25.4 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8970,8 +9143,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 22.86 105.4099 0)
+		(property "Value" "MountingHole"
+			(at 25.4 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8981,8 +9154,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
-			(at 20.32 105.41 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 22.86 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8993,7 +9166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 105.41 0)
+			(at 22.86 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9003,8 +9176,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 20.32 105.41 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 22.86 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9013,14 +9186,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "337fd16a-40f3-4414-beae-a719015a38bd")
 		)
 		(instances
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "H1")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -9136,7 +9306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 29.21 40.3352 0)
 			(hide yes)
 			(show_name no)
@@ -9429,85 +9599,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 20.32 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6351c158-463b-4590-afa6-f2baf2fcdb66")
-		(property "Reference" "#PWR031"
-			(at 20.32 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 20.32 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 20.32 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4bc71b21-112b-4bf6-a5d3-4231e86de7f8")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 181.61 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -9586,8 +9677,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 200.66 130.81 0)
+		(lib_id "Switch:SW_Push")
+		(at 204.47 46.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9596,31 +9687,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "659cee99-baaa-424e-90a5-e26c26a3b41e")
-		(property "Reference" "J2"
-			(at 203.2 130.8099 0)
+		(uuid "6609c2bf-53c5-4cf6-a48f-646299a1bca5")
+		(property "Reference" "SW3"
+			(at 205.74 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 203.2 133.3499 0)
+		(property "Value" "SW_Push"
+			(at 205.74 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_1.00mm:PinSocket_1x04_P1.00mm_Vertical"
-			(at 200.66 130.81 0)
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"
+			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9631,7 +9722,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 130.81 0)
+			(at 199.39 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9641,8 +9732,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 200.66 130.81 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 204.47 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9653,21 +9744,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "e3d8f8cb-90e7-43e3-a1e2-455f3d5abc9a")
-		)
-		(pin "4"
-			(uuid "1380878b-ba69-4115-9c7b-5765e1d72260")
+			(uuid "c19497d5-e5e7-4a94-9604-a42caaaf4eef")
 		)
 		(pin "2"
-			(uuid "d063b911-3527-4486-8741-2f84027b71fe")
-		)
-		(pin "3"
-			(uuid "66e6bc34-2606-46ac-81e9-50b13fb363ad")
+			(uuid "1d598612-968d-42f8-8270-b6805c1cc1fd")
 		)
 		(instances
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "J2")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -9753,8 +9838,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 50.8 120.65 0)
+		(lib_id "Device:C_Small")
+		(at 217.17 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9763,31 +9848,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "79a52be6-7ca1-4399-929c-4d966b23c6c0")
-		(property "Reference" "#PWR029"
-			(at 50.8 127 0)
-			(hide yes)
+		(uuid "7ba92bbd-aa47-470f-9838-4a340ff12dea")
+		(property "Reference" "C17"
+			(at 219.71 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 50.8 125.73 0)
-			(hide yes)
+		(property "Value" "100n"
+			(at 219.71 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 50.8 120.65 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 217.17 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9798,7 +9883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 120.65 0)
+			(at 217.17 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,8 +9893,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 120.65 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 217.17 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9818,14 +9903,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "b803e6e1-b3c9-46fb-bc6f-ab1e6ac60fc6")
 		)
 		(pin "1"
-			(uuid "a2ab11c2-5eb6-489d-b7c2-c33edaa34695")
+			(uuid "1d7290cf-05d7-48e6-a4ac-a4933320ce71")
 		)
 		(instances
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "#PWR029")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9949,7 +10037,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 220.98 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10190,7 +10278,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 39.37 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10600,6 +10688,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 204.47 40.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97921c6d-f721-4756-8891-2cc2d1dc90d8")
+		(property "Reference" "#PWR029"
+			(at 204.47 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f59ca543-80f3-4858-bd8c-a14a7c341c18")
+		)
+		(instances
+			(project "STM32 Oscilloscope"
+				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 134.62 157.48 0)
 		(unit 1)
@@ -10672,85 +10839,6 @@
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
 					(reference "#PWR021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 50.8 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e11eb66-f500-45cd-bdab-b27c50a90a77")
-		(property "Reference" "#PWR030"
-			(at 50.8 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c98c2e87-1a20-458f-af83-98463a2fb604")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -10839,86 +10927,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 213.36 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6081bde-def1-4335-8203-3dab176c1103")
-		(property "Reference" "C9"
-			(at 213.36 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100n"
-			(at 213.36 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 213.36 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 223.52 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4414a22b-f624-4df3-9587-d50827a13e67")
-		)
-		(pin "1"
-			(uuid "4475972c-078c-4178-b7f0-c23815196a29")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 129.54 39.37 90)
 		(unit 1)
@@ -10950,7 +10958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -11463,164 +11471,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 208.28 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b46c87c9-630a-4060-9ec9-74a6bc5ccdd6")
-		(property "Reference" "#PWR024"
-			(at 208.28 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 208.28 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2bc768b-56ed-4cce-9558-ed04df35b8bb")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 20.32 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6704b48-9e34-49a8-a71c-e982360f3a2b")
-		(property "Reference" "H2"
-			(at 22.86 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 22.86 118.1099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
-			(at 20.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 20.32 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f64e940c-4561-4906-a1a9-cf47f10b3e5c")
-		)
-		(instances
-			(project "STM32 Oscilloscope"
-				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 260.35 27.94 0)
 		(unit 1)
@@ -11936,8 +11786,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 50.8 105.41 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 22.86 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11946,9 +11796,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c0e180c1-717c-4a5a-91da-269ab71f106e")
-		(property "Reference" "H3"
-			(at 53.34 102.8699 0)
+		(uuid "bf10f425-01bc-4c34-a269-bed9d530c025")
+		(property "Reference" "H2"
+			(at 25.4 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11958,8 +11808,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 53.34 105.4099 0)
+		(property "Value" "MountingHole"
+			(at 25.4 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11969,8 +11819,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad_Via"
-			(at 50.8 105.41 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 22.86 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11981,7 +11831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 105.41 0)
+			(at 22.86 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11991,8 +11841,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 50.8 105.41 0)
+		(property "Description" "Mounting Hole without connection"
+			(at 22.86 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12001,14 +11851,11 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "c54f08bf-3291-4982-bb9b-94d2890a87b3")
 		)
 		(instances
 			(project "STM32 Oscilloscope"
 				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
-					(reference "H3")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -12435,6 +12282,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 22.86 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc0c0133-cb33-40fe-9011-69fadc6dc654")
+		(property "Reference" "H3"
+			(at 25.4 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 25.4 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 22.86 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 22.86 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "STM32 Oscilloscope"
+				(path "/7572b98e-16cd-4591-aeab-e13f8e9434c6"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 99.06 161.29 0)
 		(unit 1)
@@ -12468,7 +12391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 97.282 161.29 90)
 			(hide yes)
 			(show_name no)
