@@ -46,5 +46,5 @@ fp-info-cache
 *.pdf
 
 # Gerber zips
-*.zips
+*.zip
 Gerbers/
