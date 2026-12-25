@@ -7,7 +7,7 @@
 	(title_block
 		(title "STM32 Oscilloscope")
 		(date "2026-12-16")
-		(rev "0.7")
+		(rev "0.8")
 		(company "Abhigyan Madhukalya")
 	)
 	(lib_symbols
@@ -9952,7 +9952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_E-Switch_EG1224_SPDT_Angled"
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_PCM12"
 			(at 44.45 36.83 0)
 			(hide yes)
 			(show_name no)
