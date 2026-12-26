@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "STM32 Oscilloscope")
-		(date "2026-12-16")
-		(rev "0.8")
+		(date "2026-12-26")
+		(rev "0.9")
 		(company "Abhigyan Madhukalya")
 	)
 	(lib_symbols
