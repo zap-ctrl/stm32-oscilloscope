@@ -47,4 +47,4 @@ fp-info-cache
 
 # Gerber zips
 *.zip
-Gerbers/
+gerbers/
